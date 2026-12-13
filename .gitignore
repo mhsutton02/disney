@@ -1,0 +1,5 @@
+# Publish only the page. Everything else stays local.
+/*
+!/index.html
+!/.gitignore
+!/.nojekyll
